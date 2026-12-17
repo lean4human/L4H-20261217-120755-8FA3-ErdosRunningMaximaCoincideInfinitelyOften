@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-120755-8FA3-ErdosRunningMaximaCoincideInfinitelyOften",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f773ae8418834f4e877e696266b1d21465b8bf21cf0abd8f9fde49d178e8fe2f",
+      "source": {
+        "revision": "93bec27218c5c69512b488185bbf509fabf1e59f",
+        "path": "README.md",
+        "sha256": "c0ab3f8d0ce12b85740acf02e67b8649a9c1bb5b9ab5271ae5d097579eac38d0",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 114 (PDF p. 2), equation (6), immediately after “I can not decide whether for infinitely many x”.",
+        "prior_credit": "Paul Erdős posed the infinitely-often equality question in the cited paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, let $P(n)$ be the set of distinct prime divisors of $n$. For each $p\\in P(n)$, take the largest power of $p$ at most $n$ and sum these powers to obtain\n\n$$f(n)=\\sum_{p\\in P(n)}p^{\\lfloor\\log_p n\\rfloor}.$$\n\nLet $\\mathcal{A}(n)$ be the family of finite sets $A$ of pairwise coprime integers $a$ satisfying $2\\le a\\le n$ such that every prime divisor of each $a$ divides $n$. Define\n\n$$F(n)=\\max_{A\\in\\mathcal{A}(n)}\\sum_{a\\in A}a.$$\n\nThe empty set is admissible and empty sums are zero. In particular, $f(1)=F(1)=0$.\n\nFor each natural cutoff $x\\ge 2$, define the running maxima over the same segment of positive integers.\n\n$$m(x)=\\max_{1\\le n<x}f(n),\\qquad M(x)=\\max_{1\\le n<x}F(n).$$\n\nDo these maxima agree for infinitely many cutoffs $x$? Equivalently, does the following hold?\n\n$$\\forall B\\in\\mathbb{N}\\;\\exists x\\in\\mathbb{N},\\quad \\max\\{2,B\\}\\le x\\ \\land\\ m(x)=M(x).$$",
+          "title": "Do the running maxima of Erdős’s two prime-factor functions coincide infinitely often?",
+          "value": "A proof would give arbitrarily large cutoffs at which the two running maxima agree. A disproof would give a bound beyond which they never agree."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，记 $P(n)$ 为 $n$ 的所有不同素因子组成的集合。对每个 $p\\in P(n)$，取不超过 $n$ 的最大的 $p$ 的幂，将这些幂相加得到\n\n$$f(n)=\\sum_{p\\in P(n)}p^{\\lfloor\\log_p n\\rfloor}.$$\n\n记 $\\mathcal{A}(n)$ 为满足以下条件的有限集合 $A$ 所构成的族。$A$ 的元素是两两互素的整数，每个元素 $a$ 满足 $2\\le a\\le n$，且 $a$ 的每个素因子都整除 $n$。定义\n\n$$F(n)=\\max_{A\\in\\mathcal{A}(n)}\\sum_{a\\in A}a.$$\n\n空集也满足这些条件。空和取零，因此 $f(1)=F(1)=0$。\n\n对每个满足 $x\\ge 2$ 的自然数截点 $x$，在同一正整数初始区间上取两个最大值。\n\n$$m(x)=\\max_{1\\le n<x}f(n),\\qquad M(x)=\\max_{1\\le n<x}F(n).$$\n\n是否有无穷多个截点 $x$ 使这两个最大值相等？等价地，下式是否成立？\n\n$$\\forall B\\in\\mathbb{N}\\;\\exists x\\in\\mathbb{N},\\quad \\max\\{2,B\\}\\le x\\ \\land\\ m(x)=M(x).$$",
+          "title": "埃尔德什两个素因子函数的前缀最大值是否在无穷多个截点相等？",
+          "value": "证明该命题将表明存在任意大的截点使两个前缀最大值相等。否证该命题将给出一个界，超过该界后两者始终不等。"
+        }
+      }
+    }
+  }
 }
